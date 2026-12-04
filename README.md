@@ -26,6 +26,7 @@ I build products and the communities around them. I study Computer Information S
 <div align="center">
 
 <img src="assets/contact-pokemon.gif" alt="Ash with Pokemon" width="400">
+
 [email](mailto:nb.narine@gmail.com) · [personal site](https://natashanarine.com/)
 
 </div>

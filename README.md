@@ -15,6 +15,8 @@ I build products and the communities around them. I study Computer Information S
 | <img src="assets/icons/pokeball-2.png" width="40"> | **try-on** | a virtual try-on chrome extension with a mobile outfit feed, built for the visa reimagine shopping track |
 | <img src="assets/icons/pokeball-3.png" width="40"> | **limontree** | team token usage visibility for enterprises, in customer discovery |
 | <img src="assets/icons/pokeball-4.png" width="40"> | **llm token cost tracker** | multi-tenant token usage tracking with prompt injection detection |
+| | [**progsu member platform**](https://members.progsu.com) | member profiles, events, and a sponsor talent pipeline for 1,700+ students |
+| | [**pinkless**](https://pinkless-marketplace.vercel.app/) | a chrome extension that exposes gender-based price gaps at kroger. 2nd place at hackhers 2026 |
 
 ## Leadership
 

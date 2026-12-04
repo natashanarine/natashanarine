@@ -21,7 +21,7 @@ I build products and the communities around them. I study Computer Information S
 - founding organizer of [hacklanta](https://hacklanta.dev/), a hackathon with 1,000+ attendees
 - ambassador for adobe 
 
-## contact
+
 
 <div align="center">
 

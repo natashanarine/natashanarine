@@ -1,12 +1,12 @@
 # Hi, I'm Natasha
 
-<p align="center">
-  <img src="assets/espeon-umbreon.gif" alt="Espeon and Umbreon pixel art">
-</p>
+<div align="center">
+
+<img src="assets/espeon-umbreon.gif" alt="Espeon and Umbreon pixel art">
 
 I build products and the communities around them. I study Computer Information Systems at Georgia State University, with an app development focus, and I'm looking for product and product marketing roles.
 
-**Graduating:** Fall 2027
+</div>
 
 ## Projects
 

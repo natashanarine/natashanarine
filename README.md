@@ -7,14 +7,15 @@ I build products and the communities around them. I study Computer Information S
 
 </div>
 
-## Projects
+## projects
 
-| Project | What it does | Link |
-| --- | --- | --- |
-| **Meme Booth** | Pose detection web app that shipped to 100+ users | [memebooth.vercel.app](https://memebooth.vercel.app) |
-| **Try-On** | Virtual try-on Chrome extension with a mobile outfit feed, built for the Visa Reimagine Shopping track | — |
-| **Limontree** | Team token usage visibility for enterprises, in customer discovery | — |
-| **LLM Token Cost Tracker** | Multi-tenant token usage tracking with prompt injection detection | — |
+| | |
+| --- | --- |
+| [**spectr**](https://github.com/Spectr-Agent/Spectr) | an assistant that uses your computer for you, by text, call, facetime or iphone app ([site](https://spectr-web-six.vercel.app)) |
+| [**neuromorf**](https://github.com/Sweeyya/neuromorf) | a compiler that runs spiking neural networks on intel loihi 2. 98.35% on mnist, 176 regression tests |
+| [**clo**](https://github.com/Sweeyya/CLO) | a carbon aware llm router. 40% of traffic to haiku with no quality loss, carbon down 37.8% |
+| [**piggy little**](https://github.com/Sweeyya/piggy-little) | a small rpg in gamemaker about a pig rescuing his family from wolves |
+| [**sweeya**](https://sweeya.vercel.app) | this site: an ascii koi pond with a hand inked 3d garden and bees |
 
 ## Leadership
 

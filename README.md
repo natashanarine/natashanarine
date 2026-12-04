@@ -6,7 +6,7 @@ I build products and the communities around them. I study Computer Information S
 
 </div>
 
-## Projects
+## projects
 
 | | | |
 | --- | --- | --- |
@@ -15,13 +15,13 @@ I build products and the communities around them. I study Computer Information S
 | <img src="assets/icons/pokeball-2.png" width="40"> | [**tags**](https://tags-landing-phi.vercel.app/) | a virtual try-on chrome extension with a mobile outfit feed, built for the visa reimagine shopping track |
 | <img src="assets/icons/pokeball-4.png" width="40"> | [**pinkless**](https://pinkless-marketplace.vercel.app/) | a chrome extension that exposes gender-based price gaps at kroger. 2nd place at hackhers 2026 |
 
-## Leadership
+## leadership
 
 - Co-President (Internal), [progsu](https://progsu.com). Co-founded with Joey Zhang and relaunched it from dormant.
 - Founding Organizer, Hacklanta.
 - Adobe Student Ambassador.
 
-## Contact
+## contact
 
 nb.narine@gmail.com
 

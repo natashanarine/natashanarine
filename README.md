@@ -10,10 +10,12 @@ I build products and the communities around them. I study Computer Information S
 
 ## Projects
 
-- **Meme Booth**: a pose detection web app that shipped to 100+ users. https://memebooth.vercel.app
-- **Try-On**: a virtual try-on Chrome extension with a mobile outfit feed, built for the Visa Reimagine Shopping track.
-- **Limontree**: team token usage visibility for enterprises, currently in customer discovery.
-- **LLM Token Cost Tracker**: multi-tenant token usage tracking with prompt injection detection.
+| Project | What it does | Link |
+| --- | --- | --- |
+| **Meme Booth** | Pose detection web app that shipped to 100+ users | [memebooth.vercel.app](https://memebooth.vercel.app) |
+| **Try-On** | Virtual try-on Chrome extension with a mobile outfit feed, built for the Visa Reimagine Shopping track | — |
+| **Limontree** | Team token usage visibility for enterprises, in customer discovery | — |
+| **LLM Token Cost Tracker** | Multi-tenant token usage tracking with prompt injection detection | — |
 
 ## Leadership
 

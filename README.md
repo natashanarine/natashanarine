@@ -9,12 +9,12 @@ I build products and the communities around them. I study Computer Information S
 
 ## projects
 
-| | |
-| --- | --- |
-| [**meme booth**](https://memebooth.vercel.app) | a pose detection web app that shipped to 100+ users |
-| **try-on** | a virtual try-on chrome extension with a mobile outfit feed, built for the visa reimagine shopping track |
-| **limontree** | team token usage visibility for enterprises, in customer discovery |
-| **llm token cost tracker** | multi-tenant token usage tracking with prompt injection detection |
+| | | |
+| --- | --- | --- |
+| <img src="assets/icons/pokeball-1.png" width="40"> | [**meme booth**](https://memebooth.vercel.app) | a pose detection web app that shipped to 100+ users |
+| <img src="assets/icons/pokeball-2.png" width="40"> | **try-on** | a virtual try-on chrome extension with a mobile outfit feed, built for the visa reimagine shopping track |
+| <img src="assets/icons/pokeball-3.png" width="40"> | **limontree** | team token usage visibility for enterprises, in customer discovery |
+| <img src="assets/icons/pokeball-4.png" width="40"> | **llm token cost tracker** | multi-tenant token usage tracking with prompt injection detection |
 
 ## Leadership
 

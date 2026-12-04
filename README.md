@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Natasha
 
-<!--
-**natashanarine/natashanarine** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build products and the communities around them. I study Computer Information Systems at Georgia State University, with an app development focus, and I'm looking for product and product marketing roles.
 
-Here are some ideas to get you started:
+**Graduating:** Fall 2027
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+- **Meme Booth**: a pose detection web app that shipped to 100+ users. https://memebooth.vercel.app
+- **Try-On**: a virtual try-on Chrome extension with a mobile outfit feed, built for the Visa Reimagine Shopping track.
+- **Limontree**: team token usage visibility for enterprises, currently in customer discovery.
+- **LLM Token Cost Tracker**: multi-tenant token usage tracking with prompt injection detection.
+
+## Leadership
+
+- Co-President (Internal), [progsu](https://progsu.com). Co-founded with Joey Zhang and relaunched it from dormant.
+- Founding Organizer, Hacklanta.
+- Adobe Student Ambassador.
+
+## Contact
+
+nb.narine@gmail.com

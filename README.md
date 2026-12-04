@@ -2,7 +2,6 @@
 <h1>Hi, I'm Natasha</h1>
 <img src="assets/espeon-umbreon.gif" alt="Espeon and Umbreon pixel art">
 
-<h1>Hi, I'm Natasha</h1>
 I build products and the communities around them. I study Computer Information Systems at Georgia State University, with an app development focus, and I'm looking for product and product marketing roles.
 
 </div>

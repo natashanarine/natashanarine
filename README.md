@@ -28,6 +28,6 @@ nb.narine@gmail.com
 
 <div align="center">
 
-<img src="assets/contact-pokemon.gif" alt="Ash with Pokemon" width="250">
+<img src="assets/contact-pokemon.gif" alt="Ash with Pokemon" width="400">
 
 </div>

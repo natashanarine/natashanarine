@@ -25,3 +25,9 @@ I build products and the communities around them. I study Computer Information S
 ## Contact
 
 nb.narine@gmail.com
+
+<div align="center">
+
+<img src="assets/contact-pokemon.gif" alt="Ash with Pokemon" width="250">
+
+</div>

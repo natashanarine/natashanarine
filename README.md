@@ -24,7 +24,7 @@ I build products and the communities around them. I study Computer Information S
 ## contact
 
 <div align="center">
-[email](nb.narine@gmail.com) [personal site](https://natashanarine.com/)
+[email](mailto:nb.narine@gmail.com) [personal site](https://natashanarine.com/)
 
 <div align="center">
 

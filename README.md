@@ -18,8 +18,8 @@ I build products and the communities around them. I study Computer Information S
 ## experience 
 
 - president of [progsu](https://progsu.com), the largest tech org at gsu
-- founding organizer of [hacklanta](https://hacklanta.dev/)
-- 
+- founding organizer of [hacklanta](https://hacklanta.dev/), a hackathon with 1,000+ attendees
+- ambassador for adobe 
 
 ## contact
 

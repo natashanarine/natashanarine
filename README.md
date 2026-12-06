@@ -8,7 +8,7 @@ I build products and the communities around them. I study Computer Information S
 
 ## projects
 
-| | project | about |
+| | | |
 | :--- | :--- | :--- |
 | <img src="assets/icons/pokeball-3.png" width="40"> | [**progsu member platform**](https://members.progsu.com) | member profiles, events, and a sponsor talent pipeline for 1,700+ students |
 | <img src="assets/icons/pokeball-1.png" width="40"> | [**meme booth**](https://memebooth.vercel.app) | a pose detection web app that shipped to 100+ users |

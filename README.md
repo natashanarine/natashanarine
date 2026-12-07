@@ -6,7 +6,7 @@ I build products and the communities around them. I study Computer Information S
 
 </div>
 
-## projects
+## my favorite projects
 
 | | | |
 | :--- | :--- | :--- |
